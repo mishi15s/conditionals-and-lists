@@ -1,0 +1,9 @@
+fruits=["apple","cherry","banana"]
+print(fruits)
+fruits.append("strawberry")
+print(fruits)
+print(len(fruits))
+fruits.remove("banana")
+print(fruits)
+fruits[2]="orange"
+print(fruits)
